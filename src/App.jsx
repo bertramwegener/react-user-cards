@@ -1,8 +1,10 @@
 import { useEffect, useState } from "react";
 import Header from "./components/Header";
 import UserList from "./components/UserList";
+import PostList from "./components/PostList";
 import Footer from "./components/Footer";
 import AppInfo from "./components/AppInfo";
+
 
 function App() {
   const [users, setUsers] = useState([]);
@@ -80,6 +82,7 @@ function App() {
       </form>
 
       <UserList users={users} onDelete={handleDeleteUser} />
+      <PostList />
       <Footer />
     </div>
   );
